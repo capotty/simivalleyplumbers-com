@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simivalleyplumbers.com/sitemap.xml
